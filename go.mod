@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	github.com/zalando/go-keyring v0.2.8
-	golang.org/x/net v0.63.0
-	golang.org/x/sys v0.50.0
+	golang.org/x/net v0.64.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
